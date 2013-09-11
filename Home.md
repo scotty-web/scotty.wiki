@@ -1,3 +1,3 @@
 Welcome to the Scotty wiki!
 
-* [Scotty Starter](Scotty-Starter)
+* [Scotty Starter](wiki/Scotty-Starter)
