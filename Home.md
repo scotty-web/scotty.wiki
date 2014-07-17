@@ -1,3 +1,6 @@
 Welcome to the Scotty wiki!
 
+Please feel free to add links or commentary you find useful when working with Scotty. Links to your own blog posts or hackage packages which are highly encouraged!
+
+* [Making A Website With Haskell](http://adit.io/posts/2013-04-15-making-a-website-with-haskell.html) - An in-depth tutorial for creating a site with Scotty, blaze-html, and Persistent.
 * [Scotty Starter](wiki/Scotty-Starter)
