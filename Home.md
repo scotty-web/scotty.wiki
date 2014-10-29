@@ -4,3 +4,4 @@ Please feel free to add links or commentary you find useful when working with Sc
 
 * [Making A Website With Haskell](http://adit.io/posts/2013-04-15-making-a-website-with-haskell.html) - An in-depth tutorial for creating a site with Scotty, blaze-html, and Persistent.
 * [Scotty Starter](wiki/Scotty-Starter)
+* [The Antiblog](http://github.com/geekyfox/antiblog) - Simple blog engine made with Scotty, blaze-html and postgresql-simple
