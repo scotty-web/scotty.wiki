@@ -8,3 +8,4 @@ Please feel free to add links or commentary you find useful when working with Sc
 * [The Antiblog](http://github.com/geekyfox/antiblog) - Simple blog engine made with Scotty, blaze-html and postgresql-simple. (June 7, 2016).
 * [REST JSON blog server (MySQL)](https://github.com/dbushenko/scotty-blog) - Example of REST JSON blog server with scotty, aeson, mysql, mysql-simple, resource-pool and basic authentication. (May 7, 2015).
 * [REST JSON blog server (PostgreSQL)](https://github.com/dbushenko/scotty-blog-postgres) - Example of REST JSON blog server with scotty, aeson, postgresql-simple, resource-pool and basic authentication. (May 10, 2015).
+* [Using IO with scotty] (https://github.com/Chrisr850/simple-scotty-website) - Using RandomIO with scotty
