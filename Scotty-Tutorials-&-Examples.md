@@ -11,6 +11,7 @@ Please feel free to add links or commentary you find useful when working with Sc
 * [REST JSON blog server (MySQL)](https://github.com/dbushenko/scotty-blog) - Example of REST JSON blog server with scotty, aeson, mysql, mysql-simple, resource-pool and basic authentication. (May 7, 2015).
 * [REST JSON blog server (PostgreSQL)](https://github.com/dbushenko/scotty-blog-postgres) - Example of REST JSON blog server with scotty, aeson, postgresql-simple, resource-pool and basic authentication. (May 10, 2015).
 * [Practical Haskell - Building a JSON API](http://seanhess.github.io/2015/08/19/practical-haskell-json-api.html) (Aug 19, 2015)
+* [Basic HTTP auth with Scotty](https://ro-che.info/articles/2016-04-14-scotty-http-basic-auth) (April 14, 2016)
 * [Using IO with scotty](https://github.com/Chrisr850/simple-scotty-website) - Using RandomIO with scotty (November 20, 2016)
 * [Simple website with data being charted with highcharts](https://github.com/chrissound/ArchPackageCompareStats) - A simple website built using Scotty - uses transformers. Also uses Mustache. (March, 2017)
  
