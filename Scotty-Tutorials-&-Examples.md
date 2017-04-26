@@ -14,4 +14,4 @@ Please feel free to add links or commentary you find useful when working with Sc
 * [Basic HTTP auth with Scotty](https://ro-che.info/articles/2016-04-14-scotty-http-basic-auth) (April 14, 2016)
 * [Using IO with scotty](https://github.com/Chrisr850/simple-scotty-website) - Using RandomIO with scotty (November 20, 2016)
 * [Simple website with data being charted with highcharts](https://github.com/chrissound/ArchPackageCompareStats) - A simple website built using Scotty - uses transformers. Also uses Mustache. (March, 2017)
- 
+* [Scotty & BlazeHtml webapp](https://github.com/alanbuxton/planck-chauffeur) (April, 2017)
