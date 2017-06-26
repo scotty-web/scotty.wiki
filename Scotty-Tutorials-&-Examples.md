@@ -16,3 +16,4 @@ Please feel free to add links or commentary you find useful when working with Sc
 * [Simple website with data being charted with highcharts](https://github.com/chrissound/ArchPackageCompareStats) - A simple website built using Scotty - uses transformers. Also uses Mustache. (March, 2017)
 * [Scotty & BlazeHtml webapp](https://github.com/alanbuxton/planck-chauffeur) (April, 2017)
 * [Understanding Scotty Implementation](http://devanla.com/drafts/read-you-a-scotty.html) (May 2017)
+* [An Example in Scotty + Aeson + MonadTransformers + Parsec](https://github.com/functor-soup/fixer-api-haskell-wrapper) (June 2017)
