@@ -6,7 +6,7 @@ Please feel free to add links or commentary you find useful when working with Sc
 * [Making A Website With Haskell](http://adit.io/posts/2013-04-15-making-a-website-with-haskell.html) - An in-depth tutorial for creating a site with Scotty, blaze-html, and Persistent. (July 16, 2014).
 * [24 Days of Hackage: scotty](https://ocharles.org.uk/blog/posts/2013-12-05-24-days-of-hackage-scotty.html) - A 1,200 word example of Scotty GET and POST handlers, including exception handling.
 * [Building a JSON REST API in Haskell](http://taylor.fausak.me/2014/10/21/building-a-json-rest-api-in-haskell/) - (October 21, 2014).
-* [Scotty Starter](wiki/Scotty-Starter) - (Jan 27, 2014).
+* [Scotty Starter](../Scotty-Starter) - (Jan 27, 2014).
 * [The Antiblog](http://github.com/geekyfox/antiblog) - Simple blog engine made with Scotty, blaze-html and postgresql-simple. (June 7, 2016).
 * [REST JSON blog server (MySQL)](https://github.com/dbushenko/scotty-blog) - Example of REST JSON blog server with scotty, aeson, mysql, mysql-simple, resource-pool and basic authentication. (May 7, 2015).
 * [REST JSON blog server (PostgreSQL)](https://github.com/dbushenko/scotty-blog-postgres) - Example of REST JSON blog server with scotty, aeson, postgresql-simple, resource-pool and basic authentication. (May 10, 2015).
