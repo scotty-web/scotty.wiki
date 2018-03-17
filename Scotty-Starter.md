@@ -6,4 +6,4 @@ Features:
 
 [Demo Starter Site Here](http://scottystarter.herokuapp.com)
 
-Code is here if interested: https://github.com/scotty-web/scotty-starter
+Code: https://github.com/scotty-web/scotty-starter
