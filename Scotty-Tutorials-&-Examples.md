@@ -18,3 +18,4 @@ Please feel free to add links or commentary you find useful when working with Sc
 * [Understanding Scotty Implementation](http://devanla.com/drafts/read-you-a-scotty.html) (May 2017)
 * [An Example in Scotty + Aeson + MonadTransformers + Parsec](https://github.com/functor-soup/fixer-api-haskell-wrapper) (June 2017)
 * [Exemplary real world backend API built with Scotty https://realworld.io](https://github.com/eckyputrady/haskell-scotty-realworld-example-app) (Oct 2017)
+* [Backend API with basic checking account functionality using a TVar as the database](https://github.com/jeopard/haskell-checking-account) (Aug 2019)
