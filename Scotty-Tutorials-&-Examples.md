@@ -19,3 +19,4 @@ Please feel free to add links or commentary you find useful when working with Sc
 * [Exemplary real world backend API built with Scotty https://realworld.io](https://github.com/eckyputrady/haskell-scotty-realworld-example-app) (Oct 2017)
 * [Backend API with basic checking account functionality using a TVar as the database](https://github.com/jeopard/haskell-checking-account) (Aug 2019)
 * [Building a Bulletin Board Using Scotty and Friends](https://gilmi.me/blog/post/2020/12/05/scotty-bulletin-board) (Dec 2020)
+* [Yet another https://realworld.io example backend API w/ Scotty](https://github.com/toptobes/realworld-scotty-hs) (Dec 2023)
